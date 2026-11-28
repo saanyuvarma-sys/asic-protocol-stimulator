@@ -86,7 +86,7 @@ This project is an educational RTL design and verification exercise.
 
 ---
 
-### 🌿 Project Vibe ✨
+### 🌸 Project Vibe ✨
 
 > ☕ *Debugging UART start/stop bits and FSM states with iced coffee!* ✨🔌
 
