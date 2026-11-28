@@ -86,9 +86,9 @@ This project is an educational RTL design and verification exercise.
 
 ---
 
-### 🌸 Project Vibe ✨
+### 🌿 Project Vibe ✨
 
-> ☕ *Debugging UART start/stop bits and FSM states with iced coffee!* 💖🔌
+> ☕ *Debugging UART start/stop bits and FSM states with iced coffee!* ✨🔌
 
 <p align="center">
   <img src="https://media.giphy.com/media/JGMaGy5beukJ96I5Xw/giphy.gif" width="260" alt="asic-protocol-stimulator cute meme" />
