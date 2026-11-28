@@ -83,3 +83,7 @@ GitHub: https://github.com/saanyuvarma-sys
 ---
 
 This project is an educational RTL design and verification exercise.
+
+<p align="center">
+  <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="260" alt="asic-protocol-stimulator preview" />
+</p>
