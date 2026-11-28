@@ -1,5 +1,9 @@
 # 🔌 UART Receiver RTL Design and Verification
 
+![Verilog](https://img.shields.io/badge/Verilog-1E293B?style=flat-square)
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-334155?style=flat-square)
+![RTL](https://img.shields.io/badge/UART-RTL%20Verification-0369A1?style=flat-square)
+
 A Verilog-based UART (Universal Asynchronous Receiver-Transmitter) receiver designed and simulated to explore serial communication, finite-state machines, and RTL verification.
 
 ## 📌 Overview
