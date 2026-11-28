@@ -91,5 +91,5 @@ This project is an educational RTL design and verification exercise.
 > ☕ *Debugging UART start/stop bits and FSM states with iced coffee!* 💖🔌
 
 <p align="center">
-  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="260" alt="asic-protocol-stimulator cute meme" />
+  <img src="https://media.giphy.com/media/7xYX78HvC5d3PCuIry/giphy.gif" width="260" alt="asic-protocol-stimulator cute meme" />
 </p>
