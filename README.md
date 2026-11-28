@@ -1,8 +1,8 @@
-# 🔌 UART Receiver RTL Design and Verification
+# 🔌 UART Receiver RTL Design and Verification 📡
 
-![Verilog](https://img.shields.io/badge/Verilog-1E293B?style=flat-square)
-![SystemVerilog](https://img.shields.io/badge/SystemVerilog-334155?style=flat-square)
-![RTL](https://img.shields.io/badge/UART-RTL%20Verification-0369A1?style=flat-square)
+![Verilog](https://img.shields.io/badge/Verilog-1E293B?style=for-the-badge)
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-334155?style=for-the-badge)
+![RTL](https://img.shields.io/badge/UART-RTL%20Verification-0369A1?style=for-the-badge)
 
 A Verilog-based UART (Universal Asynchronous Receiver-Transmitter) receiver designed and simulated to explore serial communication, finite-state machines, and RTL verification.
 
@@ -88,6 +88,8 @@ GitHub: https://github.com/saanyuvarma-sys
 
 This project is an educational RTL design and verification exercise.
 
+---
+
 <p align="center">
-  <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="220" alt="asic-protocol-stimulator preview" />
+  <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="240" alt="asic-protocol-stimulator preview" />
 </p>
