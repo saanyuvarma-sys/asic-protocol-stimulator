@@ -83,3 +83,13 @@ GitHub: https://github.com/saanyuvarma-sys
 ---
 
 This project is an educational RTL design and verification exercise.
+
+---
+
+### 😄 Project Vibe
+
+> 🔌 *Debugging UART start/stop bits and FSM states like a pro!* ⚡
+
+<p align="center">
+  <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="320" alt="Project meme" />
+</p>
