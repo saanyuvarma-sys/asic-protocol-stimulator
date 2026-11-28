@@ -91,5 +91,5 @@ This project is an educational RTL design and verification exercise.
 > 🔌 *Debugging UART start/stop bits and FSM states like a pro!* ⚡
 
 <p align="center">
-  <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="320" alt="Project meme" />
+  <img src="https://api.memegen.link/images/fry/Not_sure_if_baud_rate_is_off/Or_stop_bit_is_just_missing.png" width="320" alt="Project meme" />
 </p>
