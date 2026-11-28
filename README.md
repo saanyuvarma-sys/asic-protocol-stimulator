@@ -1,14 +1,14 @@
-UART Receiver RTL Design and Verification
+# 🔌 UART Receiver RTL Design and Verification
 
 A Verilog-based UART (Universal Asynchronous Receiver-Transmitter) receiver designed and simulated to explore serial communication, finite-state machines, and RTL verification.
 
-Project Overview
+## 📌 Overview
 
 UART is a widely used serial communication protocol in embedded systems and digital hardware. This project implements a UART receiver that captures serial data, reconstructs an 8-bit byte, and checks the stop bit to detect framing errors.
 
 The design was developed and verified through simulation.
 
-Objectives
+## 🎯 Objectives
 
 - Implement a UART receiver using Verilog HDL.
 - Understand FSM-based RTL design.
@@ -17,7 +17,7 @@ Objectives
 - Detect invalid stop bits using framing-error logic.
 - Inspect simulation results and waveforms.
 
-Design Features
+## ✨ Design Features
 
 - FSM-based receiver with IDLE, START_BIT, DATA_BITS, and STOP_BIT states.
 - 8-bit serial data reception.
@@ -85,5 +85,5 @@ GitHub: https://github.com/saanyuvarma-sys
 This project is an educational RTL design and verification exercise.
 
 <p align="center">
-  <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="260" alt="asic-protocol-stimulator preview" />
+  <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="220" alt="asic-protocol-stimulator preview" />
 </p>
